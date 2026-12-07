@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.14
+
+- Mozilla's roots as of Thu Dec  3 04:12:02 2026 GMT. Removed: Buypass Class 2 Root CA; Buypass Class 3 Root CA; Certigna Root CA; QuoVadis Root CA 1 G3; QuoVadis Root CA 3 G3
+
 ## 0.2.13
 
 - `https_set_range(from)`: ask for a body from a given byte on (`Range: bytes=from-`), to go on with a download that broke off. Only the calling thread's requests ask so, so icons fetched beside a download still get theirs whole; the server answers 206 with the rest, or 200 with everything when it does not do ranges
